@@ -1,0 +1,54 @@
+
+/* A continuación se importa el tipo de letra a utilizar (Open Sans) 
+y los dos archivos de estilo específicos para impresion y pantalla*/
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
+@import url('pantalla.css') screen;
+@import url('impresion.css') print;
+
+
+/* Modelo de cajas e identidad visual general */
+
+* {
+    /* box-sizing: border-box hace que el padding y el border se incluyan 
+       dentro del width/height total del elemento, evitando desbordamientos */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, textarea {
+    /* Los elementos de formulario no heredan la fuente del body por defecto */
+    font-family: inherit;
+}
+
+/* Clases para los colores de la web */
+
+.texto-azul     { color: #1932ff; }
+.texto-verde    { color: #0b8043; }
+.texto-amarillo { color: #f6bf26; }
+
+.fondo-azul     { background-color: #1932ff; }
+.fondo-verde    { background-color: #0b8043; }
+.fondo-amarillo { background-color: #f6bf26; }
+
+.borde-azul     { border: 2px solid #1932ff; }
+.borde-verde    { border: 2px solid #0b8043; }
+.borde-amarillo { border: 2px solid #f6bf26; }

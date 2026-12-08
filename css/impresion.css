@@ -1,0 +1,35 @@
+/* Estilos específicos para impresión:
+Oculta cabecera, navegación, pie de página y controles interactivos,
+conservando únicamente el contenido principal legible sobre fondo blanco. */
+
+header,
+nav,
+footer,
+.barra-filtros,
+.formulario-contacto,
+.seccion-banner-doble {
+    display: none !important;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 11pt;
+}
+
+.seccion-centrada,
+.seccion-fondo-gris {
+    background-color: #ffffff;
+    padding: 20px 0;
+}
+
+/* En papel apilamos las tarjetas en bloque para evitar cortes entre páginas */
+.grid-tres-columnas {
+    display: block;
+}
+
+.tarjeta-pilar,
+.tarjeta-proyecto {
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+}

@@ -4,272 +4,252 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>rebeccacampos</title>
-        <link rel="stylesheet" href="/css/principal.css">
-
-        <!-- Para usar el tipo de letra Open Sans -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://gstatic.com" crossorigin>
-        <link href="https://googleapis.com" rel="stylesheet">
+        <link rel="stylesheet" href="css/principal.css">
     </head>
     <body>
         <header>
             <nav id="sticky-nav">
-                <!-- quiero que sea sticky -->
+                <!-- Cabecera con Flexbox (logotipo a la izquierda y menú a la derecha)-->
                 <!-- ⚠️ exportar bien todas las imagenes en figma para que tengan buena calidad -->
-                <a href="index.html"><img src="imagenes/logo-rebeccacampos.png" /></a>
+                <a href="index.html" class="logo">
+                    <img src="imagenes/logo-rebeccacampos.png" />
+                </a>
                 <!-- ⚠️Comprobar⚠️ quiero que lleve al inicio de la página home (index.html) -->
-                <div>
-                    <a href="#">Proyectos</a>
-                    <a href="interior.html">Recursos</a>
-                    <a href="#">Trabaja conmigo</a>
-                </div>
-                <div>
-                <!-- ⚠️ exportar bien las imagenes en figma para que tengan buena calidad -->
-                <img src="imagenes/lupa.png" />
-                <button type="button">ES | EN</button>
-                <img src="imagenes/luna.png" />
+                <!-- Agrupación de los enlaces y controles para que flexbox los envie hacia la derecha-->
+                <div class="nav-derecha">
+                    <div class="nav-enlaces">
+                        <a href="index.html#proyectos">Proyectos</a>
+                        <a href="interior.html">Recursos</a>
+                        <a href="#hablemos">Trabaja conmigo</a>
+                    </div>
+                    <div class="nav-controles">
+                    <!-- ⚠️ exportar bien las imagenes en figma para que tengan buena calidad -->
+                        <img src="imagenes/lupa.png" class="icono-nav"/>
+                        <button type="button" class="btn-idioma">ES | EN</button>
+                        <img src="imagenes/luna.png" class="icono-nav"/>
+                    </div>
                 </div>
             </nav>
-            <section>
-                <div id="presentacion">
-                    <p>Product Owner . Disenadora UX . Desarrolladora Full Stack</p>
+
+            <section class="portada">
+                <div id="presentacion" class="portada-texto">
+                    <p class="pildora-subtitulo">Product Owner | Disenadora UX | Desarrolladora Full Stack</p>
+                    <h1>
+                        Creando <span class="texto-azul">software con propósito</span> y enseñando a otros a
+                        hacer lo mismo
+                    </h1>
+                    <p>
+                        Uniendo la visión estratégica de <span>Product Management</span>, la
+                        importancia de un buen <span>Diseño UX</span> basado en el usuario y
+                        el rigor técnico de la <span>Arquitectura de Software</span>
+                    </p>
+                    <div class="portada-botones">
+                        <a href="#proyectos" class="btn-primario">Ver proyectos</a>
+                        <a href="#hablemos" class="btn-secundario">Trabaja conmigo</a>
                     </div>
-                        <h1>
-                            Creando <span>software con propósito</span> y enseñando a otros a
-                            hacer lo mismo
-                        </h1>
-                        <p>
-                            Uniendo la visión estratégica de <span>Product Management</span>, la
-                            importancia de un buen <span>Diseño UX</span> basado en el usuario y
-                            el rigor técnico de la <span>Arquitectura de Software</span>
-                        </p>
-                    <div>
-                    <button type="button">Ver proyectos</button>
-                    <button type="button">Trabaja conmigo</button>
                 </div>
-                <img src="imagenes/rebecca-ilustracion.png"> <!-- ⚠️ exportar bien todas las imagenes en figma para que tengan buena calidad -->
+                
+                <div class="portada-imagen">
+                    <img src="imagenes/rebecca-ilustracion.png" alt="Ilustración de Rebecca Campos"> <!-- ⚠️ exportar bien todas las imagenes en figma para que tengan buena calidad -->
+                </div>
             </section>
         </header>
         <main>
-            <section id="competencias">
-                <h1>Mapa de Carrera y Competencias</h1>
-                <p>Haz clic en cada área para explorar los detalles de mi camino profesional</p>
-                <div id="selectores-competencias">
-                    <div>
-                        <div>
-                            <img src="imagenes/circulito-azul.png"> 
-                            <div>
-                                <p>Desarrollo y Tecnología</p>
-                            </div>
-                            <h2>Programación & Arquitectura</h2>
-                            <p>Construcción de software limpio, escalable y mantenible con enfoque en arquitectura sólida.</p>
-                            <a>Ver habilidades <img src="imagenes/flechita.png"></a> <!-- ⚠️ exportar bien todas las imagenes en figma para que tengan buena calidad y del color correcto -->
-                        </div> 
-                    </div>
+            <!-- Sección 1: mapa de carrera y competencias -->
+            <section id="competencias" class="seccion-centrada">
+                <h1 class="titulo-seccion">Mapa de Carrera y Competencias</h1>
+                <p class="subtitulo-seccion">Haz clic en cada área para explorar los detalles de mi camino profesional</p>
+                <div id="selectores-competencias" class="grid-tres-columnas">
+                    <!-- Tarjeta Azul -->
+                    <article class="tarjeta-pilar borde-azul">
+                        <div class="pilar-cabecera">
+                            <img src="imagenes/circulito-azul.png" alt="" class="punto-color">
+                            <span class="etiqueta-pilar texto-azul">Desarrollo y Tecnología</span>
+                        </div>
+                        <h2>Programación & Arquitectura</h2>
+                        <p>Construcción de software limpio, escalable y mantenible con enfoque en arquitectura sólida.</p>
+                        <a href="#info-competencias" class="enlace-pilar texto-azul">Ver habilidades <img src="imagenes/flechita.png" alt=""></a>
+                    </article>
 
-                    <div>
-                        <div>
-                            <img src="imagenes/circulito-verde.png">
-                            <div>
-                                <p>Branding y Diseño</p>
-                            </div>
-                            <h2>Branding & Diseño UX</h2>
-                            <p>Investigación de usuarios, diseño de interfaces claras y sistemas de diseño con identidad visual.</p>
-                            <a>Ver habilidades <img src="imagenes/flechita.png"></a> <!-- ⚠️ exportar bien todas las imagenes en figma para que tengan buena calidad y del color correcto -->
-                        </div> 
-                    </div>
+                    <!-- Tarjeta Verde -->
+                    <article class="tarjeta-pilar borde-verde">
+                        <div class="pilar-cabecera">
+                            <img src="imagenes/circulito-verde.png" alt="" class="punto-color">
+                            <span class="etiqueta-pilar texto-verde">Branding y Diseño</span>
+                        </div>
+                        <h2>Branding & Diseño UX</h2>
+                        <p>Investigación de usuarios, diseño de interfaces claras y sistemas de diseño con identidad visual.</p>
+                        <a href="#info-competencias" class="enlace-pilar texto-verde">Ver habilidades <img src="imagenes/flechita.png" alt=""></a>
+                    </article>
 
-                    <div>
-                        <div>
-                            <img src="imagenes/circulito-amarillo.png">
-                            <div>
-                                <p>Producto & Metodologías Agiles</p>
-                            </div>
-                            <h2>Product Management</h2>
-                            <p>Liderazgo de equipos multi-disciplinares, gestión de backlog y sisión estratégica de producto.</p>
-                            <a>Ver habilidades <img src="imagenes/flechita.png"></a> <!-- ⚠️ exportar bien todas las imagenes en figma para que tengan buena calidad y del color correcto -->
-                        </div> 
-                    </div>
+                    <!-- Tarjeta Amarilla -->
+                    <article class="tarjeta-pilar borde-amarillo">
+                        <div class="pilar-cabecera">
+                            <img src="imagenes/circulito-amarillo.png" alt="" class="punto-color">
+                            <span class="etiqueta-pilar texto-amarillo">Producto & Metodologías Ágiles</span>
+                        </div>
+                        <h2>Product Management</h2>
+                        <p>Liderazgo de equipos multidisciplinares, gestión de backlog y visión estratégica de producto.</p>
+                        <a href="#info-competencias" class="enlace-pilar texto-amarillo">Ver habilidades <img src="imagenes/flechita.png" alt=""></a>
+                    </article>
                 </div>
-                <div id="info-competencias"> <!--Ver cómo voy a plantear esto con javascript por ahora solo tengo uno (tienen que ser 3)-->
-                    <div>
-                        <div>
-                            <p>Branding y Diseño</p>
-                        </div>
-                        <h2>Diseño UX/UI</h2>
-                        <p>Enfoque en Clean Code, principios SOLID y estructuras desacopladas. Diseñando APIs robustas y asegurando mantenibilidad en el tiempo</p>
-                        <p class="enMayusculas">Tecnologías & Herramientas</p>
-                        <div>
-                            <div> <!--Esto en el futuro podría ser una etiqueta button de manera que si la persona hace click pueda ver una página con información específica del tema por ejemplo de la herramienta figma-->
-                                <p>Figma</p>
-                            </div>
-                            <div>
-                                <p>User Research</p>
-                            </div>
-                            <div>
-                                <p>Wireframing</p>
-                            </div>
-                            <div>
-                                <p>Branding</p>
-                            </div>
-                        </div>
-                    </div> 
+
+                <!-- Panel inferior de detalle -->
+                <div id="info-competencias" class="panel-detalle">
+                    <span class="etiqueta-pilar texto-verde">Branding y Diseño</span>
+                    <h2>Diseño UX/UI</h2>
+                    <p>Enfoque en Clean Code, principios SOLID y estructuras desacopladas. Diseñando APIs robustas y asegurando mantenibilidad en el tiempo.</p>
+                    <p class="enMayusculas">Tecnologías & Herramientas</p>
+                    <div class="lista-etiquetas">
+                        <span class="etiqueta-gris">Figma</span>
+                        <span class="etiqueta-gris">User Research</span>
+                        <span class="etiqueta-gris">Wireframing</span>
+                        <span class="etiqueta-gris">Branding</span>
+                    </div>
                 </div>
             </section>
-
-            <section id="proyectos"> <!-- ⚠️ la idea aqui es usar flexbox-->
-                <div>
-                    <h1>Proyectos</h1>
-                    <nav>
-                        <!-- Aquí la idea es que vaya el nav de la sección de proyectos:
-                        la funcionalidad del buscador y los filtros se harán con javascript-->
+            
+            <!-- Sección 2: proyectos usando css grid -->
+            <section id="proyectos" class="seccion-fondo-gris">
+                <div class="cabecera-filtros">
+                    <h1 class="titulo-seccion-izq">Proyectos</h1>
+                    <nav class="barra-filtros" aria-label="Filtrar proyectos">
                         <div class="contenedor-buscador">
-                            <img src="imagenes/lupa.png" />
-                            <!-- no usamos la etiqueta form ya que no queremos enviar datos al servidor, 
-                            la idea es usar un .addEventListener() usando javascript para usar el input como filtro en tiempo real  -->
-                            <input type="text" id="buscador-proyectos" name="proyectosAbuscar" placeholder="Buscar proyecto..."> 
+                            <img src="imagenes/lupa.png" alt="Buscar" />
+                            <input type="search" id="buscador-proyectos" name="proyectosAbuscar" placeholder="Buscar proyecto...">
                         </div>
-                        <!-- botones que actuan como filtros
-                        No van dentro de una etiqueta form  porque son controles de interfaz, 
-                        no tienen el propósito de recoger datos del usuario para enviarlos o procesarlos a un servidor-->
-                        <button type="button">Todos</button>
-                        <button type="button">Productos</button>
-                        <button type="button">UX/UI</button>
-                        <button type="button">Software</button>
+                        <button type="button" class="btn-filtro activo">Todos</button>
+                        <button type="button" class="btn-filtro">Productos</button>
+                        <button type="button" class="btn-filtro">UX/UI</button>
+                        <button type="button" class="btn-filtro">Software</button>
                     </nav>
                 </div>
-                <div id="grid-proyectos">
-                    <article> <!--Tarjeta 1-->
-                        <!-- Bloque superior de color (puede contener el texto del rol o una imagen de fondo) -->
-                        <div>
-                            <p>ROL: PRODUCT OWNER</p>
-                        </div>
 
-                        <!-- Bloque inferior blanco -->
-                        <div>
-                            <div >
+                <!-- Grid de 3 columnas con imagen, título y texto breve en cada tarjeta -->
+                <div id="grid-proyectos" class="grid-tres-columnas">
+                    <!-- Tarjeta 1 (Amarilla) -->
+                    <article class="tarjeta-proyecto borde-amarillo">
+                        <div class="tarjeta-cabecera fondo-amarillo">
+                            <p>ROL: PRODUCT OWNER</p>
+                            <img src="imagenes/circulito-amarillo.png" alt="Icono Product Owner">
+                        </div>
+                        <div class="tarjeta-cuerpo">
+                            <div>
                                 <h3>Optimización del Backlog</h3>
                                 <p>Refactorización del flujo de trabajo Scrum, priorización con MoSCoW y alineación entre stakeholders técnicos y comerciales.</p>
                             </div>
-
-                            <!-- Pie de tarjeta con etiquetas a la izquierda y enlace a la derecha -->
-                            <div>
-                                <div>
-                                    <span>Scrum</span>
-                                    <span>Jira</span>
+                            <div class="tarjeta-pie">
+                                <div class="lista-etiquetas">
+                                    <span class="etiqueta-gris">Scrum</span>
+                                    <span class="etiqueta-gris">Jira</span>
                                 </div>
-                                <a href="#">Detalles ➔</a>
+                                <a href="interior.html" class="texto-amarillo">Detalles ➔</a>
                             </div>
                         </div>
                     </article>
 
-                    <article> <!--Tarjeta 2-->
-                        <!-- Bloque superior de color (puede contener el texto del rol o una imagen de fondo) -->
-                        <div>
+                    <!-- Tarjeta 2 (Verde) -->
+                    <article class="tarjeta-proyecto borde-verde">
+                        <div class="tarjeta-cabecera fondo-verde">
                             <p>ROL: UX DESIGNER</p>
+                            <img src="imagenes/circulito-verde.png" alt="Icono UX Designer">
                         </div>
-
-                        <!-- Bloque inferior blanco -->
-                        <div>
-                            <div >
+                        <div class="tarjeta-cuerpo">
+                            <div>
                                 <h3>Crear un sistema de diseño</h3>
                                 <p>Creación de un sistema de componentes accesibles en Figma con documentación para desarrolladores.</p>
                             </div>
-
-                            <!-- Pie de tarjeta con etiquetas a la izquierda y enlace a la derecha -->
-                            <div>
-                                <div>
-                                    <span>Figma</span>
+                            <div class="tarjeta-pie">
+                                <div class="lista-etiquetas">
+                                    <span class="etiqueta-gris">Figma</span>
                                 </div>
-                                <a href="#">Detalles ➔</a>
+                                <a href="interior.html" class="texto-verde">Detalles ➔</a>
                             </div>
                         </div>
                     </article>
 
-                    <article> <!--Tarjeta 3-->
-                        <!-- Bloque superior de color (puede contener el texto del rol o una imagen de fondo) -->
-                        <div>
+                    <!-- Tarjeta 3 (Azul) -->
+                    <article class="tarjeta-proyecto borde-azul">
+                        <div class="tarjeta-cabecera fondo-azul">
                             <p>ROL: DEVELOPER</p>
+                            <img src="imagenes/circulito-azul.png" alt="Icono Developer">
                         </div>
-
-                        <!-- Bloque inferior blanco -->
-                        <div>
-                            <div >
-                                <h3>Arquitectura & Microservicios</h3>
-                                <p>Diseno modular desacoplado en TypeScript con patrones de arquitectura en capas e integración continua.</p>
-                            </div>
-
-                            <!-- Pie de tarjeta con etiquetas a la izquierda y enlace a la derecha -->
+                        <div class="tarjeta-cuerpo">
                             <div>
-                                <div>
-                                    <span>TypeScript</span>
-                                    <span>Node.js</span>
+                                <h3>Arquitectura & Microservicios</h3>
+                                <p>Diseño modular desacoplado en TypeScript con patrones de arquitectura en capas e integración continua.</p>
+                            </div>
+                            <div class="tarjeta-pie">
+                                <div class="lista-etiquetas">
+                                    <span class="etiqueta-gris">TypeScript</span>
+                                    <span class="etiqueta-gris">Node.js</span>
                                 </div>
-                                <a href="#">Detalles ➔</a>
+                                <a href="interior.html" class="texto-azul">Detalles ➔</a>
                             </div>
                         </div>
                     </article>
                 </div>
             </section>
+            
 
-            <section class="hablemos">
-                <div>
-                    <h1>Hablemos</h1>
-                    <p>Cuéntame sobre tu proyecto o duda y te responderé lo antes posible</p>
+            <!-- SECCIÓN HABLEMOS -->
+        <section id="hablemos" class="seccion-centrada">
+            <h1 class="titulo-seccion">Hablemos</h1>
+            <p class="subtitulo-seccion">Cuéntame sobre tu proyecto o duda y te responderé lo antes posible</p>
+
+            <form action="#" method="post" class="formulario-contacto">
+                <div class="campo-formulario">
+                    <label for="nombre-home">NOMBRE</label>
+                    <input type="text" id="nombre-home" name="nombre" placeholder="Tu nombre" required>
                 </div>
-                <form action="#" method="post">
-                    <div>
-                        <label for="nombre">NOMBRE</label>
-                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
-                    </div>
 
-                    <div>
-                        <label for="email">EMAIL</label>
-                        <input type="email" id="email" name="email" placeholder="Tu mejor email" required>
-                    </div>
-
-                    <!-- Campo obligatorio exigido en la rúbrica de UD2 -->
-                    <div>
-                        <label for="dni">DNI</label>
-                        <input 
-                            type="text" 
-                            id="dni" 
-                            name="dni" 
-                            placeholder="12345678A" 
-                            pattern="[0-9]{8}[A-Za-z]" 
-                            title="Debe contener 8 cifras seguidas de una letra" 
-                            required>
-                    </div>
-
-                    <div>
-                        <label for="mensaje">MENSAJE</label>
-                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿En que puedo ayudarte?" required></textarea>
-                    </div>
-
-                    <button type="submit">Enviar mensaje</button>
-                </form>
-            </section>
-        </main>
-
-        <footer>
-            <div class="footer-superior">
-                <a href="#"><img src="imagenes/logo-rebeccacampos.png" /></a>
-
-                <!-- Navegación interna -->
-                <nav>
-                    <a href="#">Proyectos</a>
-                    <a href="#">Recursos</a>
-                    <a href="#">Trabaja conmigo</a>
-                </nav>
-
-                <!-- Enlaces externos / Redes -->
-                <div class="footer-social">
-                    <a href="https://github.com/rebeccacampos" target="_blank">GitHub</a>
-                    <a href="https://linkedin.com/in/levelupwithbecca" target="_blank">Linkedin</a>
+                <div class="campo-formulario">
+                    <label for="email-home">EMAIL</label>
+                    <input type="email" id="email-home" name="email" placeholder="Tu mejor email" required>
                 </div>
+
+                <div class="campo-formulario">
+                    <label for="dni-home">DNI</label>
+                    <input 
+                        type="text" 
+                        id="dni-home" 
+                        name="dni" 
+                        placeholder="12345678A" 
+                        pattern="[0-9]{8}[A-Za-z]" 
+                        title="Debe contener 8 cifras seguidas de una letra" 
+                        required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="mensaje-home">MENSAJE</label>
+                    <textarea id="mensaje-home" name="mensaje" rows="5" placeholder="¿En qué puedo ayudarte?" required></textarea>
+                </div>
+
+                <!-- RÚBRICA 4: Ejemplo de estilo directo mediante el atributo style -->
+                <button type="submit" class="btn-enviar" style="letter-spacing: 0.5px;">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="footer-superior">
+            <a href="index.html" class="logo">
+                <img src="imagenes/logo-rebeccacampos.png" alt="Logo Rebecca Campos" />
+            </a>
+
+            <nav class="footer-nav" aria-label="Navegación del pie de página">
+                <a href="#proyectos">Proyectos</a>
+                <a href="interior.html">Recursos</a>
+                <a href="#hablemos">Trabaja conmigo</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/rebeccacampos" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/levelupwithbecca" target="_blank" rel="noopener noreferrer">Linkedin</a>
             </div>
+        </div>
 
         <p class="footer-copyright">© 2026 Rebecca Campos</p>
-        </footer>
-    </body>
+    </footer>
+</body>
 </html>
