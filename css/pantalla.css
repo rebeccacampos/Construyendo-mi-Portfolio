@@ -1,0 +1,617 @@
+/* Cabecera sticky organizada con flexbox */
+
+header {
+    background-color: #e3e5e6;
+}
+#sticky-nav {
+    position: sticky;        /* Mantiene la barra fija arriba al hacer scroll */
+    top: 0;
+    z-index: 100;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+
+    /* Flexbox: logotipo a la izquierda, .nav-derecha a la derecha */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+}
+
+/* Ajuste del tamaño del logotipo */
+.logo img {
+    height: 28px;
+    width: auto;
+}
+
+.nav-derecha {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-enlaces {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-enlaces a {
+    color: #1932ff;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.nav-enlaces a:hover {
+    text-decoration: underline;
+}
+
+.nav-controles {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icono-nav {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.btn-idioma {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* Sección de portada (presentación)*/
+
+.portada {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 8% 0 8%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.portada-texto {
+    flex: 1;
+    padding-bottom: 60px;
+}
+
+.pildora-subtitulo {
+    display: inline-block;
+    background-color: #eef2ff;
+    color: #1932ff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.portada-texto h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.portada-texto p {
+    color: #555555;
+    font-size: 1rem;
+    margin-bottom: 28px;
+}
+
+.portada-botones {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-primario {
+    display: inline-block;
+    background-color: #1932ff;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.btn-primario:hover {
+    background-color: #1224b8;
+}
+
+.btn-secundario {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #cccccc;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.portada-imagen {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Ventana de código en interior.html */
+.ventana-codigo {
+    flex: 0.85;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    margin-bottom: 60px;
+    overflow: hidden;
+}
+
+.ventana-barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 0.8rem;
+    color: #777777;
+}
+
+.ventana-puntos {
+    display: flex;
+    gap: 6px;
+}
+
+.ventana-puntos img {
+    width: 10px;
+    height: 10px;
+}
+
+.ventana-contenido {
+    padding: 20px;
+}
+
+/* ==========================================================================
+   RÚBRICA 6 y 9: Secciones generales del <main> y Modelo de Caja
+   ========================================================================== */
+.seccion-centrada {
+    padding: 80px 8%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.seccion-fondo-gris {
+    background-color: #f6f6f6;
+    padding: 80px 8%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #1932ff;
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.titulo-seccion-izq {
+    color: #1932ff;
+    font-size: 2.1rem;
+    font-weight: 800;
+}
+
+.subtitulo-seccion {
+    text-align: center;
+    color: #555555;
+    max-width: 650px;
+    margin: 0 auto 48px auto;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   RÚBRICA 8: CSS Grid de 3 columnas (Reutilizable en Competencias y Proyectos)
+   ========================================================================== */
+.grid-tres-columnas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas del mismo ancho */
+    gap: 28px;                             /* Separación entre tarjetas */
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   TARJETAS DE COMPETENCIAS (index.html) Y PILARES (interior.html)
+   ========================================================================== */
+.tarjeta-pilar {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.pilar-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.punto-color {
+    width: 24px;
+    height: 24px;
+}
+
+.etiqueta-pilar {
+    background-color: #f4f4f4;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tarjeta-pilar h2 {
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.tarjeta-pilar p {
+    font-size: 0.85rem;
+    color: #555555;
+}
+
+.enlace-pilar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: auto; /* Empuja el enlace al fondo de la tarjeta */
+    cursor: pointer;
+}
+
+.enlace-pilar img {
+    width: 14px;
+}
+
+/* Panel desplegable inferior de competencias en index.html */
+.panel-detalle {
+    margin-top: 28px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 20px;
+    padding: 28px;
+}
+
+.panel-detalle h2 {
+    margin: 12px 0 8px 0;
+    font-size: 1.25rem;
+}
+
+.enMayusculas {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #555555;
+    margin-top: 20px;
+}
+
+.lista-etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.etiqueta-gris {
+    background-color: #e8e8e8;
+    color: #555555;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* Barra de buscardor y filtros (proyectos y recursos) */
+.cabecera-filtros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1300px;
+    margin: 0 auto 40px auto;
+}
+
+.barra-filtros {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.contenedor-buscador {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #e8e8e8;
+    padding: 8px 16px;
+    border-radius: 50px;
+}
+
+.contenedor-buscador img {
+    width: 16px;
+    height: 16px;
+}
+
+.contenedor-buscador input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 0.85rem;
+    width: 150px;
+}
+
+.btn-filtro {
+    border: none;
+    background-color: #e8e8e8;
+    color: #555555;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-filtro.activo {
+    background-color: #1932ff;
+    color: #ffffff;
+}
+
+/* Tarjetas de proyectos y recursos (cabecera color + cuerpo blanco) */
+.tarjeta-proyecto {
+    background-color: #ffffff;
+    border-radius: 26px;
+    overflow: hidden; /* Recorta la banda superior para que respete el border-radius */
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-cabecera {
+    height: 115px;
+    padding: 20px 24px;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* Icono opcional dentro de la cabecera de la tarjeta para cumplir el requisito de <img> */
+.tarjeta-cabecera img {
+    width: 28px;
+    height: 28px;
+}
+
+.tarjeta-cuerpo {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+    gap: 24px;
+}
+
+.tarjeta-cuerpo h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.tarjeta-cuerpo p {
+    font-size: 0.85rem;
+    color: #555555;
+}
+
+.tarjeta-pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.tarjeta-pie a {
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Banner doble en interior.html */
+.seccion-banner-doble {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 900px;
+    margin: 70px auto 0 auto;
+    padding: 0 8%;
+}
+
+.tarjeta-cta {
+    background-color: #f4f4f4;
+    border-radius: 24px;
+    padding: 40px 28px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tarjeta-cta h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.tarjeta-cta p {
+    font-size: 0.85rem;
+    color: #555555;
+    margin-bottom: 12px;
+}
+
+.tarjeta-cta a {
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* Formulario y modelo de cajas */
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-formulario label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #555555;
+    text-transform: uppercase;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    background-color: #e8e8e8;
+    color: #111111;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.campo-formulario input {
+    border-radius: 50px;
+}
+
+.campo-formulario textarea {
+    border-radius: 24px;
+    resize: vertical;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    box-shadow: 0 0 0 2px #1932ff;
+}
+
+.btn-enviar {
+    margin-top: 8px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    background-color: #1932ff;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #1224b8;
+}
+
+/* Footer */
+.pie-pagina {
+    background-color: #f4f4f4;
+    padding: 50px 8% 25px 8%;
+    margin-top: 60px;
+}
+
+.footer-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.footer-nav,
+.footer-social {
+    display: flex;
+    gap: 28px;
+}
+
+.footer-nav a {
+    color: #1932ff;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+}
+
+.footer-social a {
+    color: #111111;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.footer-social a:hover {
+    color: #1932ff;
+}
+
+.footer-copyright {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #777777;
+}
+
+/* Diseño Responsive mediante Media Query (≤ 600px)
+Pasa las tarjetas de 3 columnas a 1 columna en pantallas pequeñas */
+@media (max-width: 600px) {
+    #sticky-nav,
+    .nav-derecha,
+    .nav-enlaces {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .portada {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portada-botones {
+        justify-content: center;
+    }
+
+    /* Cambio de 3 columnas a 1 columna en móviles */
+    .grid-tres-columnas,
+    .seccion-banner-doble {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-superior,
+    .footer-nav,
+    .footer-social {
+        flex-direction: column;
+        text-align: center;
+    }
+}
